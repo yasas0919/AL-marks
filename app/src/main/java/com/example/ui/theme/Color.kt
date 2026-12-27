@@ -1,0 +1,92 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Neutral Editorial Palette
+val LightBackground = Color(0xFFF8FAFC)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFF1F5F9)
+val LightSurfaceContainerLow = Color(0xFFF8FAFC)
+val LightSurfaceContainer = Color(0xFFF1F5F9)
+val LightSurfaceContainerHigh = Color(0xFFE2E8F0)
+val LightOutline = Color(0xFFCBD5E1)
+val LightOutlineVariant = Color(0xFFE2E8F0)
+val LightOnBackground = Color(0xFF0F172A)
+val LightOnSurface = Color(0xFF0F172A)
+val LightOnSurfaceVariant = Color(0xFF475569)
+
+// Dark Slate Editorial Palette
+val DarkBackground = Color(0xFF0B1120)
+val DarkSurface = Color(0xFF111827)
+val DarkSurfaceVariant = Color(0xFF1E293B)
+val DarkSurfaceContainerLow = Color(0xFF0F172A)
+val DarkSurfaceContainer = Color(0xFF1E293B)
+val DarkSurfaceContainerHigh = Color(0xFF334155)
+val DarkOutline = Color(0xFF475569)
+val DarkOutlineVariant = Color(0xFF1E293B)
+val DarkOnBackground = Color(0xFFF8FAFC)
+val DarkOnSurface = Color(0xFFF1F5F9)
+val DarkOnSurfaceVariant = Color(0xFF94A3B8)
+
+// Primary Brand Accent (Refined Cobalt Indigo)
+val PrimaryLight = Color(0xFF2563EB)
+val PrimaryDark = Color(0xFF60A5FA)
+val PrimaryContainerLight = Color(0xFFDBEAFE)
+val PrimaryContainerDark = Color(0xFF1E3A8A)
+val OnPrimaryLight = Color(0xFFFFFFFF)
+val OnPrimaryDark = Color(0xFF0B1120)
+
+// Subject Color Tokens — Physics (Cobalt Blue)
+val PhysicsLight = Color(0xFF2563EB)
+val PhysicsDark = Color(0xFF60A5FA)
+val PhysicsContainerLight = Color(0xFFEFF6FF)
+val PhysicsContainerDark = Color(0xFF172554)
+val PhysicsEssayLight = Color(0xFF0284C7)
+val PhysicsEssayDark = Color(0xFF38BDF8)
+
+// Subject Color Tokens — Chemistry (Emerald Green)
+val ChemistryLight = Color(0xFF059669)
+val ChemistryDark = Color(0xFF34D399)
+val ChemistryContainerLight = Color(0xFFECFDF5)
+val ChemistryContainerDark = Color(0xFF064E3B)
+val ChemistryEssayLight = Color(0xFF0D9488)
+val ChemistryEssayDark = Color(0xFF2DD4BF)
+
+// Subject Color Tokens — Combined Maths (Royal Violet & Warm Amber split)
+val MathsLight = Color(0xFF7C3AED)
+val MathsDark = Color(0xFFA78BFA)
+val MathsContainerLight = Color(0xFFF5F3FF)
+val MathsContainerDark = Color(0xFF2E1065)
+
+val AppliedLight = Color(0xFFD97706)
+val AppliedDark = Color(0xFFFBBF24)
+val AppliedContainerLight = Color(0xFFFFFBEB)
+val AppliedContainerDark = Color(0xFF451A03)
+
+// Semantic Trend / Grade Colors
+val GradeALight = Color(0xFF059669)
+val GradeADark = Color(0xFF34D399)
+val GradeBLight = Color(0xFF2563EB)
+val GradeBDark = Color(0xFF60A5FA)
+val GradeCLight = Color(0xFF7C3AED)
+val GradeCDark = Color(0xFFA78BFA)
+val GradeSLight = Color(0xFFD97706)
+val GradeSDark = Color(0xFFFBBF24)
+val GradeFLight = Color(0xFFDC2626)
+val GradeFDark = Color(0xFFF87171)
+
+// Heatmap Intensities
+val HeatEmptyLight = Color(0xFFE2E8F0)
+val HeatEmptyDark = Color(0xFF1E293B)
+val HeatLevel1Light = Color(0xFFBFDBFE)
+val HeatLevel1Dark = Color(0xFF1E3A8A)
+val HeatLevel2Light = Color(0xFF60A5FA)
+val HeatLevel2Dark = Color(0xFF2563EB)
+val HeatLevel3Light = Color(0xFF2563EB)
+val HeatLevel3Dark = Color(0xFF3B82F6)
+val HeatLevel4Light = Color(0xFF1D4ED8)
+val HeatLevel4Dark = Color(0xFF60A5FA)
+
+// Paired Essay Accent (Coral / Rose for unmistakable contrast vs MCQ line in charts)
+val EssayAccentLight = Color(0xFFE11D48)
+val EssayAccentDark = Color(0xFFFB7185)
